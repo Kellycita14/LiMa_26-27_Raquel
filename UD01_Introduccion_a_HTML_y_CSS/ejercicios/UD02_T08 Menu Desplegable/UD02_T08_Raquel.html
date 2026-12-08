@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="author" content="Raquel" />
+        <meta name="description" content="html" />
+        <meta name="keywords" content="html" />
+        <style>
+            .menu, .submenu {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                width: 180px;
+                background: #f2f2f2;
+                border: 1px solid #999;
+                font-size: 18px;
+            }
+
+            .menu li {
+                position: relative;
+                border-bottom: 1px solid #bfbfbf;
+            }
+
+            .menu li:last-child {
+                border-bottom: none;
+            }
+
+            .menu a {
+                display: block;
+                padding: 8px 10px 8px 30px;
+                text-decoration: none;
+                color: #333;
+                background: url("flecha_inactiva.png") no-repeat 8px center;
+            }
+
+            .menu a:hover {
+                background-color: #eaf6ff;
+                color: #0066aa;
+                background-image: url("flecha_activa.png");
+            }
+
+            .submenu {
+                display: none;
+                position: absolute;
+                top: 0;
+                left: 180px;
+                z-index: 1;
+            }
+            .menu li:hover > .submenu {
+                display: block;
+            }
+
+            .active > a {
+                background-color: #cceeff;
+                color: #005599;
+                font-weight: bold;
+                background-image: url("flecha_azul.png");
+            }
+
+        </style>
+    </head>
+
+<body>
+    <nav>
+        <ul class="menu">
+            <li><a href="#">Elemento 1</a></li>
+            <li><a href="#">Elemento 2</a></li>
+
+            <li>
+                <a href="#">Elemento 3</a>
+                <ul class="submenu">
+                    <li><a href="#">Enlace 3.1</a></li>
+
+                    <li>
+                        <a href="#">Enlace 3.2</a>
+                        <ul class="submenu">
+                            <li><a href="#">Enlace 3.1</a></li>
+                            <li><a href="#">Enlace 3.2</a></li>
+                            <li><a href="#">Enlace 3.3</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Enlace 3.3</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Elemento 4</a></li>
+            <li><a href="#">Elemento 5</a></li>
+            <li><a href="#">Elemento 6</a></li>
+        </ul>
+    </nav>
+</body>
+
+</html>
