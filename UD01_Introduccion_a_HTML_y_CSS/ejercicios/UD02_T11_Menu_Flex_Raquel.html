@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="author" content="Raquel"/>
+        <meta name="description" content="html"/>
+        <meta name="keywords" content="html"/>
+        <style>
+
+            body{
+                font-family: "Arial", "sans-serif";
+                font-size: 12px;
+                width: 30%;
+                margin: 0 auto;
+                margin-top: 25px;
+            }
+
+            .nav1, .nav2, .nav3, .nav4, .nav5{
+                background-color: gray;
+                margin-bottom: 30px;
+            }
+
+            ul{
+                display: flex;
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            li{
+                background-color: cornflowerblue;
+                border: 1px solid gray;
+                padding: 4px 20px;
+            }
+
+            a{
+                text-decoration: none;
+                color: white;
+            }
+
+            .nav1 ul{
+                justify-content: flex-start;
+            }
+
+            .nav2 ul{
+                justify-content: flex-end;
+            }
+
+            .nav3 li{
+                flex: 1;
+                text-align: center;
+            }
+
+            .nav4 ul{
+                justify-content: space-between;
+            }
+
+            .nav5 ul{
+                justify-content: space-around;
+            }
+
+        </style>
+    </head>
+    <body>
+        <nav class="nav1">
+            <ul>
+                <li><a href="">Enlace1</a></li>
+                <li><a href="">Enlace2</a></li>
+                <li><a href="">Enlace3</a></li>
+            </ul>
+        </nav>
+
+        <nav class="nav2">
+            <ul>
+                <li><a href="">Enlace1</a></li>
+                <li><a href="">Enlace2</a></li>
+                <li><a href="">Enlace3</a></li>
+            </ul>
+        </nav>
+
+        <nav class="nav3">
+            <ul>
+                <li><a href="">Enlace1</a></li>
+                <li><a href="">Enlace2</a></li>
+                <li><a href="">Enlace3</a></li>
+            </ul>
+        </nav>
+
+        <nav class="nav4">
+            <ul>
+                <li><a href="">Enlace1</a></li>
+                <li><a href="">Enlace2</a></li>
+                <li><a href="">Enlace3</a></li>
+            </ul>
+        </nav>
+
+        <nav class="nav5">
+            <ul>
+                <li><a href="">Enlace1</a></li>
+                <li><a href="">Enlace2</a></li>
+                <li><a href="">Enlace3</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>
