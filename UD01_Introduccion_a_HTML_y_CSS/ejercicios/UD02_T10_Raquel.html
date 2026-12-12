@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Raquel" />
+    <meta name="description" content="html" />
+    <meta name="keywords" content="html" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif
+        }
+
+        header {
+            background-color: #202C36;
+            text-align: center;
+            padding-top: 0.5em;
+        }
+
+        hgroup {
+            padding-bottom: 0.5em;
+        }
+
+        header * {
+            color: white;
+            margin: 0;
+        }
+
+        header>p {
+            font-size: 0.80rem;
+            text-transform: uppercase;
+            padding-top: 0.25em;
+        }
+
+        header hgroup h2 {
+            font-size: 0.80rem;
+            font-style: italic;
+            padding-top: 0.25em;
+        }
+
+
+        header nav {
+            background-color: #A52C2C;
+        }
+
+        header nav ul {
+            display: flex;
+            list-style-type: none;
+            padding: 0;
+            justify-content: center;
+        }
+
+        header nav ul a {
+            display: block;
+
+            text-decoration: none;
+            text-transform: uppercase;
+
+            font-size: 0.80rem;
+            font-family: sans-serif;
+
+            padding: 0.25rem 0.75rem;
+        }
+
+        header nav ul a:hover {
+            background-color: #6d1d1d;
+        }
+
+        main,
+        footer {
+            max-width: 960px;
+            width: 80%;
+            min-width: 600px;
+            margin: 0 auto;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            border-top: 2px solid #333;
+            font-size: 12px;
+        }
+
+        section>h2 {
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #A52C2C;
+            margin: 0;
+        }
+
+        article h1 {
+            margin: 0;
+        }
+
+        figure {
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        figure img {
+            object-fit: cover;
+            overflow: hidden;
+            height: 240px;
+            width: 100%;
+        }
+
+        figcaption {
+            color: #333;
+            font-size: 0.65rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        section {
+            border-bottom: 2px solid #333;
+            margin-top: 1.5rem;
+        }
+
+        .flota-izq {
+            float: left;
+            margin-right: 0.5rem;
+        }
+
+        .flota-der {
+            float: right;
+            margin-left: 0.5rem;
+        }
+
+        .img-peque img {
+            width: 280px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .img-peque {
+            width: 280px;
+            height: 200px;
+        }
+
+
+        table {
+            border-collapse: collapse;
+            font-family: sans-serif;
+            width: 100%;
+            font-size: 0.80rem;
+            border-bottom: 2px solid #333;
+        }
+
+        thead {
+            background-color: lightgray;
+            border-bottom: 2px solid rgb(157, 157, 157);
+        }
+
+        table caption {
+            font-weight: bold;
+            font-size: 0.90rem;
+            text-align: left;
+        }
+
+        th,
+        td {
+            padding: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <p>Lunes, 28 de noviembre de 2026</p>
+        <hgroup>
+            <h1>El heraldo de Maceda</h1>
+            <h2>La actualidad, más cerca de lo que parece</h2>
+        </hgroup>
+        <nav>
+            <ul>
+                <li><a href="">Portada</a></li>
+                <li><a href="">Local</a></li>
+                <li><a href="">Sociedad</a></li>
+                <li><a href="">Cultura</a></li>
+                <li><a href="">Economía</a></li>
+                <li><a href="">Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>En portada</h2>
+            <article>
+                <h1>La ciudad recupera sus espacios públicos con un ambicioso plan de renovación</h1>
+                <p>El proyecto contempla la transformación de varias plazas, la creación de nuevas zonas verdes y la
+                    recuperación de espacios peatonales en el centro urbano. La iniciativa pretende mejorar la calidad
+                    de vida de los vecinos y adaptar el espacio urbano a las nuevas necesidades de movilidad y
+                    convivencia.</p>
+                <figure>
+                    <img src="https://picsum.photos/1280/600" alt="">
+                    <figcaption>
+                        <span>Las actuaciones comenzarán en los próximos meses</span>
+                        <span>Fuente: Redacción</span>
+                    </figcaption>
+                </figure>
+                <p>El Ayuntamiento ha presentado esta mañana un nuevo plan de intervención urbana que pretende
+                    transformar algunos de los espacios más transitados de la ciudad. La propuesta incluye la renovación
+                    del mobiliario, la ampliación de zonas verdes y la mejora de los itinerarios peatonales. La
+                    iniciativa pretende mejorar la calidad de vida de los vecinos y adaptar el espacio urbano a las
+                    nuevas necesidades de movilidad y convivencia. Para ello, se actuará sobre zonas que actualmente
+                    presentan problemas de accesibilidad, falta de sombra y escasez de mobiliario urbano. Entre las
+                    actuaciones previstas destaca la renovación de la plaza Mayor, donde se instalarán nuevas áreas de
+                    descanso, se ampliarán las zonas ajardinadas y se sustituirá parte del pavimento. También se prevé
+                    recuperar varias calles del casco histórico para dar prioridad a los desplazamientos a pie y en
+                    bicicleta.</p>
+                <p>Según fuentes municipales, las primeras actuaciones se centrarán en los barrios con mayor densidad de
+                    población. El calendario definitivo se dará a conocer después del periodo de consultas con
+                    asociaciones vecinales. La iniciativa pretende mejorar la calidad de vida de los vecinos y adaptar
+                    el espacio urbano a las nuevas necesidades de movilidad y convivencia. Para ello, se actuará sobre
+                    zonas que actualmente presentan problemas de accesibilidad, falta de sombra y escasez de mobiliario
+                    urbano. Entre las actuaciones previstas destaca la renovación de la plaza Mayor, donde se instalarán
+                    nuevas áreas de descanso, se ampliarán las zonas ajardinadas y se sustituirá parte del pavimento.
+                    También se prevé recuperar varias calles del casco histórico para dar prioridad a los
+                    desplazamientos a pie y en bicicleta.</p>
+            </article>
+        </section>
+        <section>
+            <h2>Local</h2>
+            <article>
+                <h1>Los mercados municipales amplían sus horarios de apertura</h1>
+                <p></p>
+                <figure class="flota-izq img-peque">
+                    <img src="https://picsum.photos/1280/601" alt="">
+                </figure>
+                <p>Investigadores de distintas instituciones participarán en un programa de divulgación que llevará
+                    talleres científicos a colegios e institutos de la comarca. La iniciativa pretende mejorar la
+                    calidad de vida de los vecinos y adaptar el espacio urbano a las nuevas necesidades de movilidad y
+                    convivencia. Para ello, se actuará sobre zonas que actualmente presentan problemas de accesibilidad,
+                    falta de sombra y escasez de mobiliario urbano. Entre las actuaciones previstas destaca la
+                    renovación de la plaza Mayor, donde se instalarán nuevas áreas de descanso, se ampliarán las zonas
+                    ajardinadas y se sustituirá parte del pavimento. También se prevé recuperar varias calles del casco
+                    histórico para dar prioridad a los desplazamientos a pie y en bicicleta.</p>
+                <p>Las actividades incluirán demostraciones prácticas, pequeños experimentos y encuentros con
+                    profesionales de diferentes disciplinas. La iniciativa pretende mejorar la calidad de vida de los
+                    vecinos y adaptar el espacio urbano a las nuevas necesidades de movilidad y convivencia. Para ello,
+                    se actuará sobre zonas que actualmente presentan problemas de accesibilidad, falta de sombra y
+                    escasez de mobiliario urbano. Entre las actuaciones previstas destaca la renovación de la plaza
+                    Mayor, donde se instalarán nuevas áreas de descanso, se ampliarán las zonas ajardinadas y se
+                    sustituirá parte del pavimento. También se prevé recuperar varias calles del casco histórico para
+                    dar prioridad a los desplazamientos a pie y en bicicleta.</p>
+            </article>
+        </section>
+        <section>
+            <h2>Sociedad</h2>
+            <article>
+                <h1>Una nueva iniciativa acerca la ciencia a los centros educativos</h1>
+                <p></p>
+                <figure class="flota-der img-peque">
+                    <img src="https://picsum.photos/1280/602" alt="">
+                </figure>
+                <p>Investigadores de distintas instituciones participarán en un programa de divulgación que llevará
+                    talleres científicos a colegios e institutos de la comarca. La iniciativa pretende mejorar la
+                    calidad de vida de los vecinos y adaptar el espacio urbano a las nuevas necesidades de movilidad y
+                    convivencia. Para ello, se actuará sobre zonas que actualmente presentan problemas de accesibilidad,
+                    falta de sombra y escasez de mobiliario urbano. Entre las actuaciones previstas destaca la
+                    renovación de la plaza Mayor, donde se instalarán nuevas áreas de descanso, se ampliarán las zonas
+                    ajardinadas y se sustituirá parte del pavimento. También se prevé recuperar varias calles del casco
+                    histórico para dar prioridad a los desplazamientos a pie y en bicicleta.</p>
+                <p>Las actividades incluirán demostraciones prácticas, pequeños experimentos y encuentros con
+                    profesionales de diferentes disciplinas. La iniciativa pretende mejorar la calidad de vida de los
+                    vecinos y adaptar el espacio urbano a las nuevas necesidades de movilidad y convivencia. Para ello,
+                    se actuará sobre zonas que actualmente presentan problemas de accesibilidad, falta de sombra y
+                    escasez de mobiliario urbano. Entre las actuaciones previstas destaca la renovación de la plaza
+                    Mayor, donde se instalarán nuevas áreas de descanso, se ampliarán las zonas ajardinadas y se
+                    sustituirá parte del pavimento. También se prevé recuperar varias calles del casco histórico para
+                    dar prioridad a los desplazamientos a pie y en bicicleta.</p>
+            </article>
+        </section>
+        <section>
+            <h2>Cultura</h2>
+            <article>
+                <h1>El festival de otoño anuncia su programación definitiva</h1>
+                <p>La organización ha confirmado una veintena de propuestas que combinan música, teatro y actividades al
+                    aire libre. El programa se desarrollará durante dos semanas en diferentes espacios de la ciudad. La
+                    iniciativa pretende mejorar la calidad de vida de los vecinos y adaptar el espacio urbano a las
+                    nuevas necesidades de movilidad y convivencia. Para ello, se actuará sobre zonas que actualmente
+                    presentan problemas de accesibilidad, falta de sombra y escasez de mobiliario urbano. Entre las
+                    actuaciones previstas destaca la renovación de la plaza Mayor, donde se instalarán nuevas áreas de
+                    descanso, se ampliarán las zonas ajardinadas y se sustituirá parte del pavimento. También se prevé
+                    recuperar varias calles del casco histórico para dar prioridad a los desplazamientos a pie y en
+                    bicicleta.</p>
+                <p>Las entradas estarán disponibles a partir del próximo lunes a través de la página oficial del
+                    festival. La iniciativa pretende mejorar la calidad de vida de los vecinos y adaptar el espacio
+                    urbano a las nuevas necesidades de movilidad y convivencia. Para ello, se actuará sobre zonas que
+                    actualmente presentan problemas de accesibilidad, falta de sombra y escasez de mobiliario urbano.
+                    Entre las actuaciones previstas destaca la renovación de la plaza Mayor, donde se instalarán nuevas
+                    áreas de descanso, se ampliarán las zonas ajardinadas y se sustituirá parte del pavimento. También
+                    se prevé recuperar varias calles del casco histórico para dar prioridad a los desplazamientos a pie
+                    y en bicicleta.</p>
+            </article>
+        </section>
+        <section>
+            <h2>Economía</h2>
+            <article>
+                <h1>El comercio local afronta una campaña navideña con expectativas positivas</h1>
+                <p>Las asociaciones comerciales esperan un incremento de las ventas respecto al ejercicio anterior,
+                    aunque advierten de que los costes siguen siendo una de las principales preocupaciones del sector.
+                </p>
+
+                <table>
+                    <caption>Previsión de ventas por sectores</caption>
+                    <thead>
+                        <tr>
+                            <th>Sector</th>
+                            <th>Previsión</th>
+                            <th>Variación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Alimentación</td>
+                            <td>Alta</td>
+                            <td>+4,2 %</td>
+                        </tr>
+                        <tr>
+                            <td>Textil</td>
+                            <td>Media</td>
+                            <td>+2,8 %</td>
+                        </tr>
+                        <tr>
+                            <td>Electrónica</td>
+                            <td>Alta</td>
+                            <td>+5,1 %</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+            <br/>
+            <br/>
+        </section>
+        
+
+        <section>
+            <h2>Deporte</h2>
+            <article>
+                <h1>El equipo local prepara una semana decisiva antes del próximo encuentro</h1>
+                <p>La plantilla afronta los próximos entrenamientos con el objetivo de llegar en las mejores condiciones al partido del domingo. El cuerpo técnico espera recuperar a varios jugadores que han estado ausentes en las últimas jornadas.</p>
+            </article>
+        </section>
+    </main>
+        <br/>
+        <br/>
+    <footer>
+        <p>El Heraldo de Maceda. Información independiente.</p>
+    </footer>
+</body>
+</html>
