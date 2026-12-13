@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="author" content="Raquel"/>
+        <meta name="description" content="html"/>
+        <meta name="keywords" content="html"/>
+        <style>
+            *{
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            body{
+                border: 1px solid black;
+            }
+
+            nav{
+                background-color: black;
+            }
+
+            nav ul{
+                list-style: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            nav > ul{
+                display: flex;
+                justify-content: flex-end;
+            }
+
+            nav li{
+                position: relative;
+            }
+
+            nav a{
+                display: block;
+                padding: 8px 10px;
+                color: white;
+                text-decoration: none;
+                font-size: 12px;
+            }
+
+            nav > ul > li > a:hover{
+                background-color: lightgray;
+                color: black;
+                padding-right: 28px;
+            }
+
+            li ul a:hover{
+                background-color: gray;
+                color: white;
+            }
+
+            .verde{
+                background-color:limegreen;
+            }
+            .espacio{
+                margin-left: 10px;
+                font-size: 15px;
+                padding-bottom: 10px;
+            }
+
+            li ul {
+                display: none;
+                position: absolute;
+                min-width: 100%;
+                background: #333;
+                white-space: nowrap;
+            }
+            li:hover ul{
+                display: block;
+            }
+
+        </style>
+    </head>
+    <body>
+        <main>
+            <section>
+                <nav>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a>
+                            <ul>
+                                <li><a href="#">Enlace 2.1</a></li>
+                                <li><a href="#">Enlace 2.2</a></li>
+                                <li><a href="#">Enlace 2.3</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Noticias</a></li>
+                        <li class="verde"><a href="#">Inicio</a></li>
+                    </ul>
+                </nav>
+            </section>
+            <section class="espacio">
+                <h1>Ejemplo de menú desplegable</h1>
+                <p>Lorem ipsum...</p>
+            </section>
+        </main>
+    </body>
+</html>
